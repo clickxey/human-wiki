@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Merged into the macOS app bundle's Info.plist by Tauri. -->
+<plist version="1.0">
+<dict>
+  <key>NSLocalNetworkUsageDescription</key>
+  <string>Human Wiki syncs directly with your other devices on this network. Nothing goes to the internet.</string>
+  <key>NSBonjourServices</key>
+  <array>
+    <string>_humanwiki._tcp</string>
+  </array>
+</dict>
+</plist>

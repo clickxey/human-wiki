@@ -1,0 +1,30 @@
+{
+  "name": "human-wiki-ui",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@fontsource-variable/literata": "^5.3.0",
+    "@tauri-apps/api": "^2.13.0",
+    "d3-force": "^3.0.1",
+    "dompurify": "^3.5.0",
+    "force-graph": "^1.52.1",
+    "marked": "^18.3.0"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.2",
+    "@tauri-apps/cli": "^2.13.0",
+    "@tsconfig/svelte": "^5.0.9",
+    "@types/d3-force": "^3.0.10",
+    "svelte": "^5.59.2",
+    "svelte-check": "^4.7.8",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.0"
+  }
+}

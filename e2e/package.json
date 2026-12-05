@@ -1,0 +1,8 @@
+{
+  "name": "human-wiki-e2e",
+  "private": true,
+  "type": "module",
+  "description": "End-to-end test of the real desktop app via tauri-driver (Linux and Windows only).",
+  "scripts": { "test": "node app.e2e.mjs" },
+  "devDependencies": { "selenium-webdriver": "^4.0.0" }
+}
