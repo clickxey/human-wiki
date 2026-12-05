@@ -846,10 +846,7 @@ impl Store {
     }
 
     /// Both versions of a photo, decrypted, for sending to a paired device.
-    pub fn media_for_transfer(
-        &self,
-        id: Uuid,
-    ) -> Result<Option<PhotoPair>> {
+    pub fn media_for_transfer(&self, id: Uuid) -> Result<Option<PhotoPair>> {
         if self.get_media(id).is_err() || !self.media_files_present(id) {
             return Ok(None);
         }
