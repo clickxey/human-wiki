@@ -4,8 +4,7 @@ An encrypted, local-first wiki of the people you know: a page per person with an
 infobox, group pages, a live graph of your connections, and reminders for
 birthdays and other occasions. Nothing leaves your device.
 
-Status: early MVP. Desktop and Android, synced over Wi-Fi. See the design doc
-for the full plan.
+Status: early MVP. Desktop and Android, synced over Wi-Fi.
 
 ## What works now
 
@@ -74,10 +73,15 @@ Prerequisites: Rust (stable), Node 20+, and Tauri's
 (on macOS, `xcode-select --install` is enough for desktop builds).
 
 ```sh
-cd ui && npm install          # once
-npx tauri dev                 # run the desktop app with hot reload
-npx tauri build               # build an installer into target/release/bundle
+cd ui
+npm install                   # once
+npm run app                   # run the desktop app with hot reload
+npm run app:build             # build an installer into target/release/bundle
 ```
+
+(These run the Tauri CLI from the repository root: it looks for `src-tauri/` below
+the folder it's started in, so a plain `npx tauri dev` inside `ui/` fails with
+"Couldn't recognize the current folder as a Tauri project".)
 
 The first Rust build compiles SQLCipher and OpenSSL from source and takes a few
 minutes; later builds are incremental. The `target/` folder grows to several GB;
@@ -101,7 +105,7 @@ cd ui && npm run check        # Svelte/TypeScript type check
 person, group, occasion, relation and gift, lock, unlock, recover.
 `e2e/sync.e2e.mjs` runs two copies side by side (separate `HUMAN_WIKI_DATA_DIR`s) and
 pairs and syncs them. tauri-driver runs on Linux and Windows only, so these are meant
-for CI rather than your Mac.
+for CI rather than macOS.
 
 ## Where data lives
 
